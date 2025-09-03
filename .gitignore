@@ -22,3 +22,26 @@ build/
 *.temp
 .idea/
 .DS_Store
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# Claude settings
+.claude/*
+
+# Virtual environments
+venv/
+ENV/
+env/
+.env
+
+# IDE files
+*.swp
+*.swo
+.vscode/
+*.sublime-*
